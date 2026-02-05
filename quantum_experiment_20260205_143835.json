@@ -1,0 +1,180 @@
+{
+  "timestamp": "2026-02-05T14:38:35.158080",
+  "backend": "ibm_fez",
+  "n_qubits": 156,
+  "n_runs": 5,
+  "shots_per_run": 1000,
+  "cnn_output": [
+    0.05,
+    0.7,
+    0.08,
+    0.1,
+    0.05,
+    0.02
+  ],
+  "classes": [
+    "buildings",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "results": [
+    {
+      "run": 1,
+      "job_id": "d629qfrc4tus73fd6csg",
+      "raw_counts": {
+        "001": 699,
+        "100": 54,
+        "000": 69,
+        "011": 81,
+        "010": 79,
+        "101": 18
+      },
+      "class_counts": {
+        "buildings": 69,
+        "forest": 699,
+        "glacier": 79,
+        "mountain": 81,
+        "sea": 54,
+        "street": 18
+      },
+      "winner": "forest"
+    },
+    {
+      "run": 2,
+      "job_id": "d629qhio8gvs73f1ub9g",
+      "raw_counts": {
+        "001": 672,
+        "010": 71,
+        "011": 98,
+        "100": 74,
+        "000": 60,
+        "111": 3,
+        "101": 21,
+        "110": 1
+      },
+      "class_counts": {
+        "buildings": 60,
+        "forest": 672,
+        "glacier": 71,
+        "mountain": 98,
+        "sea": 74,
+        "street": 21
+      },
+      "winner": "forest"
+    },
+    {
+      "run": 3,
+      "job_id": "d629qj3traac73bfsui0",
+      "raw_counts": {
+        "100": 52,
+        "001": 664,
+        "010": 65,
+        "000": 80,
+        "011": 108,
+        "110": 3,
+        "101": 25,
+        "111": 3
+      },
+      "class_counts": {
+        "buildings": 80,
+        "forest": 664,
+        "glacier": 65,
+        "mountain": 108,
+        "sea": 52,
+        "street": 25
+      },
+      "winner": "forest"
+    },
+    {
+      "run": 4,
+      "job_id": "d629qkio8gvs73f1ubd0",
+      "raw_counts": {
+        "001": 676,
+        "010": 91,
+        "000": 62,
+        "011": 97,
+        "100": 46,
+        "101": 27,
+        "110": 1
+      },
+      "class_counts": {
+        "buildings": 62,
+        "forest": 676,
+        "glacier": 91,
+        "mountain": 97,
+        "sea": 46,
+        "street": 27
+      },
+      "winner": "forest"
+    },
+    {
+      "run": 5,
+      "job_id": "d629qm3c4tus73fd6d4g",
+      "raw_counts": {
+        "001": 664,
+        "010": 80,
+        "011": 106,
+        "000": 59,
+        "100": 64,
+        "101": 26,
+        "111": 1
+      },
+      "class_counts": {
+        "buildings": 59,
+        "forest": 664,
+        "glacier": 80,
+        "mountain": 106,
+        "sea": 64,
+        "street": 26
+      },
+      "winner": "forest"
+    }
+  ],
+  "statistics": {
+    "buildings": {
+      "expected": 5.0,
+      "mean": 6.6,
+      "std": 0.782304288624318,
+      "min": 5.8999999999999995,
+      "max": 8.0
+    },
+    "forest": {
+      "expected": 70.0,
+      "mean": 67.5,
+      "std": 1.286856635371628,
+      "min": 66.4,
+      "max": 69.89999999999999
+    },
+    "glacier": {
+      "expected": 8.0,
+      "mean": 7.720000000000001,
+      "std": 0.881816307401944,
+      "min": 6.5,
+      "max": 9.1
+    },
+    "mountain": {
+      "expected": 10.0,
+      "mean": 9.8,
+      "std": 0.9528903399657278,
+      "min": 8.1,
+      "max": 10.8
+    },
+    "sea": {
+      "expected": 5.0,
+      "mean": 5.8,
+      "std": 0.9879271228182773,
+      "min": 4.6,
+      "max": 7.3999999999999995
+    },
+    "street": {
+      "expected": 2.0,
+      "mean": 2.3400000000000003,
+      "std": 0.3382306905057553,
+      "min": 1.7999999999999998,
+      "max": 2.7
+    }
+  }
+}

@@ -1,0 +1,1005 @@
+{
+  "timestamp": "2026-02-05T20:56:41.161460",
+  "backend": "ibm_fez",
+  "n_qubits": 156,
+  "n_runs": 10,
+  "shots_per_run": 1000,
+  "classes": [
+    "buildings",
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "scenarios": {
+    "dominant": {
+      "scenario": "dominant",
+      "label": "Klarer Fall (forest dominant)",
+      "cnn_output": [
+        0.05,
+        0.7,
+        0.08,
+        0.1,
+        0.05,
+        0.02
+      ],
+      "results": [
+        {
+          "run": 1,
+          "job_id": "d62f9qbc4tus73fdd14g",
+          "raw_counts": {
+            "001": 653,
+            "010": 100,
+            "011": 105,
+            "000": 70,
+            "100": 53,
+            "101": 17,
+            "111": 1,
+            "110": 1
+          },
+          "class_counts": {
+            "buildings": 70,
+            "forest": 653,
+            "glacier": 100,
+            "mountain": 105,
+            "sea": 53,
+            "street": 17
+          },
+          "unused_count": 2,
+          "valid_shots": 998,
+          "noise_leakage_pct": 0.2,
+          "winner": "forest"
+        },
+        {
+          "run": 2,
+          "job_id": "d62f9src4tus73fdd180",
+          "raw_counts": {
+            "001": 676,
+            "101": 13,
+            "011": 104,
+            "000": 70,
+            "010": 72,
+            "100": 64,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 70,
+            "forest": 676,
+            "glacier": 72,
+            "mountain": 104,
+            "sea": 64,
+            "street": 13
+          },
+          "unused_count": 1,
+          "valid_shots": 999,
+          "noise_leakage_pct": 0.1,
+          "winner": "forest"
+        },
+        {
+          "run": 3,
+          "job_id": "d62f9uio8gvs73f2550g",
+          "raw_counts": {
+            "000": 70,
+            "001": 668,
+            "100": 61,
+            "010": 94,
+            "011": 93,
+            "101": 14
+          },
+          "class_counts": {
+            "buildings": 70,
+            "forest": 668,
+            "glacier": 94,
+            "mountain": 93,
+            "sea": 61,
+            "street": 14
+          },
+          "unused_count": 0,
+          "valid_shots": 1000,
+          "noise_leakage_pct": 0.0,
+          "winner": "forest"
+        },
+        {
+          "run": 4,
+          "job_id": "d62fa23traac73bg3fc0",
+          "raw_counts": {
+            "000": 56,
+            "001": 679,
+            "011": 112,
+            "100": 47,
+            "010": 89,
+            "101": 17
+          },
+          "class_counts": {
+            "buildings": 56,
+            "forest": 679,
+            "glacier": 89,
+            "mountain": 112,
+            "sea": 47,
+            "street": 17
+          },
+          "unused_count": 0,
+          "valid_shots": 1000,
+          "noise_leakage_pct": 0.0,
+          "winner": "forest"
+        },
+        {
+          "run": 5,
+          "job_id": "d62fa3vs6ggc73fgoah0",
+          "raw_counts": {
+            "001": 666,
+            "011": 111,
+            "000": 62,
+            "010": 83,
+            "100": 51,
+            "101": 26,
+            "110": 1
+          },
+          "class_counts": {
+            "buildings": 62,
+            "forest": 666,
+            "glacier": 83,
+            "mountain": 111,
+            "sea": 51,
+            "street": 26
+          },
+          "unused_count": 1,
+          "valid_shots": 999,
+          "noise_leakage_pct": 0.1,
+          "winner": "forest"
+        },
+        {
+          "run": 6,
+          "job_id": "d62fa7fs6ggc73fgoal0",
+          "raw_counts": {
+            "001": 699,
+            "010": 84,
+            "000": 53,
+            "100": 43,
+            "011": 92,
+            "101": 29
+          },
+          "class_counts": {
+            "buildings": 53,
+            "forest": 699,
+            "glacier": 84,
+            "mountain": 92,
+            "sea": 43,
+            "street": 29
+          },
+          "unused_count": 0,
+          "valid_shots": 1000,
+          "noise_leakage_pct": 0.0,
+          "winner": "forest"
+        },
+        {
+          "run": 7,
+          "job_id": "d62fa8io8gvs73f255fg",
+          "raw_counts": {
+            "001": 663,
+            "000": 71,
+            "100": 55,
+            "010": 90,
+            "011": 98,
+            "101": 20,
+            "111": 3
+          },
+          "class_counts": {
+            "buildings": 71,
+            "forest": 663,
+            "glacier": 90,
+            "mountain": 98,
+            "sea": 55,
+            "street": 20
+          },
+          "unused_count": 3,
+          "valid_shots": 997,
+          "noise_leakage_pct": 0.3,
+          "winner": "forest"
+        },
+        {
+          "run": 8,
+          "job_id": "d62faafs6ggc73fgoapg",
+          "raw_counts": {
+            "010": 91,
+            "001": 689,
+            "000": 59,
+            "100": 40,
+            "011": 102,
+            "101": 18,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 59,
+            "forest": 689,
+            "glacier": 91,
+            "mountain": 102,
+            "sea": 40,
+            "street": 18
+          },
+          "unused_count": 1,
+          "valid_shots": 999,
+          "noise_leakage_pct": 0.1,
+          "winner": "forest"
+        },
+        {
+          "run": 9,
+          "job_id": "d62faeao8gvs73f255mg",
+          "raw_counts": {
+            "001": 678,
+            "010": 85,
+            "000": 53,
+            "011": 108,
+            "100": 48,
+            "101": 27,
+            "110": 1
+          },
+          "class_counts": {
+            "buildings": 53,
+            "forest": 678,
+            "glacier": 85,
+            "mountain": 108,
+            "sea": 48,
+            "street": 27
+          },
+          "unused_count": 1,
+          "valid_shots": 999,
+          "noise_leakage_pct": 0.1,
+          "winner": "forest"
+        },
+        {
+          "run": 10,
+          "job_id": "d62fagbtraac73bg3ft0",
+          "raw_counts": {
+            "001": 654,
+            "000": 74,
+            "100": 41,
+            "010": 114,
+            "011": 101,
+            "101": 16
+          },
+          "class_counts": {
+            "buildings": 74,
+            "forest": 654,
+            "glacier": 114,
+            "mountain": 101,
+            "sea": 41,
+            "street": 16
+          },
+          "unused_count": 0,
+          "valid_shots": 1000,
+          "noise_leakage_pct": 0.0,
+          "winner": "forest"
+        }
+      ],
+      "statistics": {
+        "buildings": {
+          "expected": 5.0,
+          "mean": 6.39,
+          "std": 0.81,
+          "min": 5.3,
+          "max": 7.4,
+          "ci_95_low": 5.8,
+          "ci_95_high": 6.97
+        },
+        "forest": {
+          "expected": 70.0,
+          "mean": 67.31,
+          "std": 1.44,
+          "min": 65.4,
+          "max": 69.9,
+          "ci_95_low": 66.28,
+          "ci_95_high": 68.34
+        },
+        "glacier": {
+          "expected": 8.0,
+          "mean": 9.03,
+          "std": 1.12,
+          "min": 7.21,
+          "max": 11.4,
+          "ci_95_low": 8.23,
+          "ci_95_high": 9.83
+        },
+        "mountain": {
+          "expected": 10.0,
+          "mean": 10.27,
+          "std": 0.69,
+          "min": 9.2,
+          "max": 11.2,
+          "ci_95_low": 9.78,
+          "ci_95_high": 10.76
+        },
+        "sea": {
+          "expected": 5.0,
+          "mean": 5.03,
+          "std": 0.81,
+          "min": 4.0,
+          "max": 6.41,
+          "ci_95_low": 4.45,
+          "ci_95_high": 5.62
+        },
+        "street": {
+          "expected": 2.0,
+          "mean": 1.97,
+          "std": 0.57,
+          "min": 1.3,
+          "max": 2.9,
+          "ci_95_low": 1.57,
+          "ci_95_high": 2.38
+        }
+      },
+      "noise_stats": {
+        "mean_pct": 0.09,
+        "max_pct": 0.3,
+        "total_unused_shots": 9
+      }
+    },
+    "close": {
+      "scenario": "close",
+      "label": "Knapper Fall (forest vs glacier)",
+      "cnn_output": [
+        0.1,
+        0.3,
+        0.25,
+        0.2,
+        0.1,
+        0.05
+      ],
+      "results": [
+        {
+          "run": 1,
+          "job_id": "d62fajqo8gvs73f255tg",
+          "raw_counts": {
+            "001": 283,
+            "000": 126,
+            "011": 184,
+            "100": 100,
+            "010": 234,
+            "101": 67,
+            "111": 3,
+            "110": 3
+          },
+          "class_counts": {
+            "buildings": 126,
+            "forest": 283,
+            "glacier": 234,
+            "mountain": 184,
+            "sea": 100,
+            "street": 67
+          },
+          "unused_count": 6,
+          "valid_shots": 994,
+          "noise_leakage_pct": 0.6,
+          "winner": "forest"
+        },
+        {
+          "run": 2,
+          "job_id": "d62falqo8gvs73f2561g",
+          "raw_counts": {
+            "100": 98,
+            "010": 247,
+            "001": 297,
+            "011": 191,
+            "101": 44,
+            "000": 120,
+            "110": 2,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 120,
+            "forest": 297,
+            "glacier": 247,
+            "mountain": 191,
+            "sea": 98,
+            "street": 44
+          },
+          "unused_count": 3,
+          "valid_shots": 997,
+          "noise_leakage_pct": 0.3,
+          "winner": "forest"
+        },
+        {
+          "run": 3,
+          "job_id": "d62fanjtraac73bg3g50",
+          "raw_counts": {
+            "010": 239,
+            "001": 309,
+            "011": 190,
+            "000": 107,
+            "100": 100,
+            "101": 53,
+            "110": 1,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 107,
+            "forest": 309,
+            "glacier": 239,
+            "mountain": 190,
+            "sea": 100,
+            "street": 53
+          },
+          "unused_count": 2,
+          "valid_shots": 998,
+          "noise_leakage_pct": 0.2,
+          "winner": "forest"
+        },
+        {
+          "run": 4,
+          "job_id": "d62faq7s6ggc73fgobe0",
+          "raw_counts": {
+            "011": 188,
+            "010": 231,
+            "000": 133,
+            "001": 304,
+            "100": 90,
+            "101": 50,
+            "110": 2,
+            "111": 2
+          },
+          "class_counts": {
+            "buildings": 133,
+            "forest": 304,
+            "glacier": 231,
+            "mountain": 188,
+            "sea": 90,
+            "street": 50
+          },
+          "unused_count": 4,
+          "valid_shots": 996,
+          "noise_leakage_pct": 0.4,
+          "winner": "forest"
+        },
+        {
+          "run": 5,
+          "job_id": "d62farrtraac73bg3gb0",
+          "raw_counts": {
+            "010": 238,
+            "100": 106,
+            "001": 323,
+            "000": 110,
+            "101": 44,
+            "011": 175,
+            "111": 2,
+            "110": 2
+          },
+          "class_counts": {
+            "buildings": 110,
+            "forest": 323,
+            "glacier": 238,
+            "mountain": 175,
+            "sea": 106,
+            "street": 44
+          },
+          "unused_count": 4,
+          "valid_shots": 996,
+          "noise_leakage_pct": 0.4,
+          "winner": "forest"
+        },
+        {
+          "run": 6,
+          "job_id": "d62fatao8gvs73f256ag",
+          "raw_counts": {
+            "010": 214,
+            "011": 188,
+            "001": 304,
+            "000": 109,
+            "100": 111,
+            "101": 72,
+            "110": 1,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 109,
+            "forest": 304,
+            "glacier": 214,
+            "mountain": 188,
+            "sea": 111,
+            "street": 72
+          },
+          "unused_count": 2,
+          "valid_shots": 998,
+          "noise_leakage_pct": 0.2,
+          "winner": "forest"
+        },
+        {
+          "run": 7,
+          "job_id": "d62fb13c4tus73fdd2l0",
+          "raw_counts": {
+            "010": 216,
+            "000": 105,
+            "100": 126,
+            "001": 301,
+            "011": 188,
+            "110": 6,
+            "101": 56,
+            "111": 2
+          },
+          "class_counts": {
+            "buildings": 105,
+            "forest": 301,
+            "glacier": 216,
+            "mountain": 188,
+            "sea": 126,
+            "street": 56
+          },
+          "unused_count": 8,
+          "valid_shots": 992,
+          "noise_leakage_pct": 0.8,
+          "winner": "forest"
+        },
+        {
+          "run": 8,
+          "job_id": "d62fb2io8gvs73f256hg",
+          "raw_counts": {
+            "100": 105,
+            "011": 201,
+            "001": 294,
+            "000": 115,
+            "101": 53,
+            "010": 228,
+            "111": 1,
+            "110": 3
+          },
+          "class_counts": {
+            "buildings": 115,
+            "forest": 294,
+            "glacier": 228,
+            "mountain": 201,
+            "sea": 105,
+            "street": 53
+          },
+          "unused_count": 4,
+          "valid_shots": 996,
+          "noise_leakage_pct": 0.4,
+          "winner": "forest"
+        },
+        {
+          "run": 9,
+          "job_id": "d62fb67s6ggc73fgobvg",
+          "raw_counts": {
+            "001": 298,
+            "000": 106,
+            "011": 189,
+            "100": 98,
+            "010": 253,
+            "111": 2,
+            "101": 53,
+            "110": 1
+          },
+          "class_counts": {
+            "buildings": 106,
+            "forest": 298,
+            "glacier": 253,
+            "mountain": 189,
+            "sea": 98,
+            "street": 53
+          },
+          "unused_count": 3,
+          "valid_shots": 997,
+          "noise_leakage_pct": 0.3,
+          "winner": "forest"
+        },
+        {
+          "run": 10,
+          "job_id": "d62fb7vs6ggc73fgoc20",
+          "raw_counts": {
+            "010": 242,
+            "011": 210,
+            "001": 277,
+            "101": 46,
+            "100": 110,
+            "000": 111,
+            "110": 2,
+            "111": 2
+          },
+          "class_counts": {
+            "buildings": 111,
+            "forest": 277,
+            "glacier": 242,
+            "mountain": 210,
+            "sea": 110,
+            "street": 46
+          },
+          "unused_count": 4,
+          "valid_shots": 996,
+          "noise_leakage_pct": 0.4,
+          "winner": "forest"
+        }
+      ],
+      "statistics": {
+        "buildings": {
+          "expected": 10.0,
+          "mean": 11.47,
+          "std": 0.94,
+          "min": 10.58,
+          "max": 13.35,
+          "ci_95_low": 10.79,
+          "ci_95_high": 12.14
+        },
+        "forest": {
+          "expected": 30.0,
+          "mean": 30.02,
+          "std": 1.28,
+          "min": 27.81,
+          "max": 32.43,
+          "ci_95_low": 29.1,
+          "ci_95_high": 30.94
+        },
+        "glacier": {
+          "expected": 25.0,
+          "mean": 23.51,
+          "std": 1.24,
+          "min": 21.44,
+          "max": 25.38,
+          "ci_95_low": 22.63,
+          "ci_95_high": 24.4
+        },
+        "mountain": {
+          "expected": 20.0,
+          "mean": 19.12,
+          "std": 0.94,
+          "min": 17.57,
+          "max": 21.08,
+          "ci_95_low": 18.44,
+          "ci_95_high": 19.79
+        },
+        "sea": {
+          "expected": 10.0,
+          "mean": 10.48,
+          "std": 1.0,
+          "min": 9.04,
+          "max": 12.7,
+          "ci_95_low": 9.77,
+          "ci_95_high": 11.2
+        },
+        "street": {
+          "expected": 5.0,
+          "mean": 5.4,
+          "std": 0.93,
+          "min": 4.41,
+          "max": 7.21,
+          "ci_95_low": 4.73,
+          "ci_95_high": 6.07
+        }
+      },
+      "noise_stats": {
+        "mean_pct": 0.4,
+        "max_pct": 0.8,
+        "total_unused_shots": 40
+      }
+    },
+    "uniform": {
+      "scenario": "uniform",
+      "label": "Gleichverteilung (unsicher)",
+      "cnn_output": [
+        0.17,
+        0.17,
+        0.17,
+        0.17,
+        0.16,
+        0.16
+      ],
+      "results": [
+        {
+          "run": 1,
+          "job_id": "d62fb9jtraac73bg3gr0",
+          "raw_counts": {
+            "011": 165,
+            "100": 149,
+            "000": 178,
+            "001": 183,
+            "101": 162,
+            "010": 161,
+            "110": 2
+          },
+          "class_counts": {
+            "buildings": 178,
+            "forest": 183,
+            "glacier": 161,
+            "mountain": 165,
+            "sea": 149,
+            "street": 162
+          },
+          "unused_count": 2,
+          "valid_shots": 998,
+          "noise_leakage_pct": 0.2,
+          "winner": "forest"
+        },
+        {
+          "run": 2,
+          "job_id": "d62fbcbc4tus73fdd32g",
+          "raw_counts": {
+            "101": 165,
+            "001": 202,
+            "100": 139,
+            "011": 157,
+            "000": 171,
+            "010": 161,
+            "110": 3,
+            "111": 2
+          },
+          "class_counts": {
+            "buildings": 171,
+            "forest": 202,
+            "glacier": 161,
+            "mountain": 157,
+            "sea": 139,
+            "street": 165
+          },
+          "unused_count": 5,
+          "valid_shots": 995,
+          "noise_leakage_pct": 0.5,
+          "winner": "forest"
+        },
+        {
+          "run": 3,
+          "job_id": "d62fbdrc4tus73fdd34g",
+          "raw_counts": {
+            "101": 173,
+            "000": 173,
+            "010": 167,
+            "001": 188,
+            "100": 146,
+            "011": 152,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 173,
+            "forest": 188,
+            "glacier": 167,
+            "mountain": 152,
+            "sea": 146,
+            "street": 173
+          },
+          "unused_count": 1,
+          "valid_shots": 999,
+          "noise_leakage_pct": 0.1,
+          "winner": "forest"
+        },
+        {
+          "run": 4,
+          "job_id": "d62fbfbc4tus73fdd380",
+          "raw_counts": {
+            "010": 175,
+            "101": 161,
+            "001": 182,
+            "000": 161,
+            "011": 166,
+            "100": 153,
+            "110": 2
+          },
+          "class_counts": {
+            "buildings": 161,
+            "forest": 182,
+            "glacier": 175,
+            "mountain": 166,
+            "sea": 153,
+            "street": 161
+          },
+          "unused_count": 2,
+          "valid_shots": 998,
+          "noise_leakage_pct": 0.2,
+          "winner": "forest"
+        },
+        {
+          "run": 5,
+          "job_id": "d62fbi7s6ggc73fgocf0",
+          "raw_counts": {
+            "000": 185,
+            "101": 167,
+            "010": 165,
+            "100": 150,
+            "011": 143,
+            "001": 186,
+            "110": 3,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 185,
+            "forest": 186,
+            "glacier": 165,
+            "mountain": 143,
+            "sea": 150,
+            "street": 167
+          },
+          "unused_count": 4,
+          "valid_shots": 996,
+          "noise_leakage_pct": 0.4,
+          "winner": "forest"
+        },
+        {
+          "run": 6,
+          "job_id": "d62fbjio8gvs73f2577g",
+          "raw_counts": {
+            "010": 145,
+            "001": 182,
+            "011": 168,
+            "100": 157,
+            "101": 164,
+            "000": 179,
+            "110": 3,
+            "111": 2
+          },
+          "class_counts": {
+            "buildings": 179,
+            "forest": 182,
+            "glacier": 145,
+            "mountain": 168,
+            "sea": 157,
+            "street": 164
+          },
+          "unused_count": 5,
+          "valid_shots": 995,
+          "noise_leakage_pct": 0.5,
+          "winner": "forest"
+        },
+        {
+          "run": 7,
+          "job_id": "d62fbl2o8gvs73f2579g",
+          "raw_counts": {
+            "100": 146,
+            "011": 178,
+            "000": 183,
+            "001": 159,
+            "101": 151,
+            "010": 180,
+            "110": 2,
+            "111": 1
+          },
+          "class_counts": {
+            "buildings": 183,
+            "forest": 159,
+            "glacier": 180,
+            "mountain": 178,
+            "sea": 146,
+            "street": 151
+          },
+          "unused_count": 3,
+          "valid_shots": 997,
+          "noise_leakage_pct": 0.3,
+          "winner": "buildings"
+        },
+        {
+          "run": 8,
+          "job_id": "d62fbojc4tus73fdd3kg",
+          "raw_counts": {
+            "001": 201,
+            "010": 149,
+            "000": 172,
+            "100": 162,
+            "101": 155,
+            "011": 157,
+            "110": 4
+          },
+          "class_counts": {
+            "buildings": 172,
+            "forest": 201,
+            "glacier": 149,
+            "mountain": 157,
+            "sea": 162,
+            "street": 155
+          },
+          "unused_count": 4,
+          "valid_shots": 996,
+          "noise_leakage_pct": 0.4,
+          "winner": "forest"
+        },
+        {
+          "run": 9,
+          "job_id": "d62fbq3c4tus73fdd3n0",
+          "raw_counts": {
+            "100": 159,
+            "011": 161,
+            "101": 164,
+            "000": 187,
+            "010": 147,
+            "001": 177,
+            "111": 2,
+            "110": 3
+          },
+          "class_counts": {
+            "buildings": 187,
+            "forest": 177,
+            "glacier": 147,
+            "mountain": 161,
+            "sea": 159,
+            "street": 164
+          },
+          "unused_count": 5,
+          "valid_shots": 995,
+          "noise_leakage_pct": 0.5,
+          "winner": "buildings"
+        },
+        {
+          "run": 10,
+          "job_id": "d62fbrio8gvs73f257ig",
+          "raw_counts": {
+            "011": 164,
+            "100": 144,
+            "001": 154,
+            "000": 183,
+            "101": 165,
+            "010": 185,
+            "110": 2,
+            "111": 3
+          },
+          "class_counts": {
+            "buildings": 183,
+            "forest": 154,
+            "glacier": 185,
+            "mountain": 164,
+            "sea": 144,
+            "street": 165
+          },
+          "unused_count": 5,
+          "valid_shots": 995,
+          "noise_leakage_pct": 0.5,
+          "winner": "glacier"
+        }
+      ],
+      "statistics": {
+        "buildings": {
+          "expected": 17.0,
+          "mean": 17.78,
+          "std": 0.81,
+          "min": 16.13,
+          "max": 18.79,
+          "ci_95_low": 17.2,
+          "ci_95_high": 18.37
+        },
+        "forest": {
+          "expected": 17.0,
+          "mean": 18.21,
+          "std": 1.55,
+          "min": 15.48,
+          "max": 20.3,
+          "ci_95_low": 17.1,
+          "ci_95_high": 19.31
+        },
+        "glacier": {
+          "expected": 17.0,
+          "mean": 16.41,
+          "std": 1.38,
+          "min": 14.57,
+          "max": 18.59,
+          "ci_95_low": 15.42,
+          "ci_95_high": 17.4
+        },
+        "mountain": {
+          "expected": 17.0,
+          "mean": 16.17,
+          "std": 0.96,
+          "min": 14.36,
+          "max": 17.85,
+          "ci_95_low": 15.48,
+          "ci_95_high": 16.86
+        },
+        "sea": {
+          "expected": 16.0,
+          "mean": 15.1,
+          "std": 0.73,
+          "min": 13.97,
+          "max": 16.27,
+          "ci_95_low": 14.58,
+          "ci_95_high": 15.63
+        },
+        "street": {
+          "expected": 16.0,
+          "mean": 16.33,
+          "std": 0.61,
+          "min": 15.15,
+          "max": 17.32,
+          "ci_95_low": 15.89,
+          "ci_95_high": 16.77
+        }
+      },
+      "noise_stats": {
+        "mean_pct": 0.36,
+        "max_pct": 0.5,
+        "total_unused_shots": 36
+      }
+    }
+  }
+}
